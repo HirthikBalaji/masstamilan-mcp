@@ -1,6 +1,7 @@
 # MassTamilan MCP Server
 
 [![CI](https://github.com/HirthikBalaji/masstamilan-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/HirthikBalaji/masstamilan-mcp/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/masstamilan-mcp.svg)](https://pypi.org/project/masstamilan-mcp/)
 [![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-purple.svg)](https://modelcontextprotocol.io/)
@@ -26,16 +27,24 @@ An async [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server
 
 ## Installation
 
+Install globally as a CLI tool with [`uv`](https://docs.astral.sh/uv/):
+
+```bash
+uv tool install masstamilan-mcp
+```
+
+Or run directly without installing:
+
+```bash
+uvx masstamilan-mcp
+```
+
+For local development from source:
+
 ```bash
 git clone https://github.com/HirthikBalaji/masstamilan-mcp.git
 cd masstamilan-mcp
 uv sync --all-groups
-```
-
-Or run directly from GitHub with `uvx`:
-
-```bash
-uvx --from git+https://github.com/HirthikBalaji/masstamilan-mcp.git masstamilan-mcp
 ```
 
 ## Usage
@@ -57,18 +66,14 @@ uv run masstamilan-mcp
 
 ## MCP Client Configuration
 
-### Using `uvx` (zero-install from GitHub)
+### Using `uvx` (recommended)
 
 ```json
 {
   "mcpServers": {
     "masstamilan": {
       "command": "uvx",
-      "args": [
-        "--from",
-        "git+https://github.com/HirthikBalaji/masstamilan-mcp.git",
-        "masstamilan-mcp"
-      ],
+      "args": ["masstamilan-mcp"],
       "env": {
         "MASSTAMILAN_DOWNLOAD_DIR": "/path/to/your/Music"
       }
@@ -122,6 +127,10 @@ uv run pytest -v
 ```
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md) for guidelines.
+
+## Disclaimer
+
+This project only automates browsing and downloading publicly accessible pages from `masstamilan.dev` for personal and educational use. It does not host or redistribute audio files and does not bypass anti-bot protections.
 
 ## License
 
