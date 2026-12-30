@@ -4,6 +4,7 @@
 
 [![CI](https://github.com/HirthikBalaji/masstamilan-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/HirthikBalaji/masstamilan-mcp/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/masstamilan-mcp.svg)](https://pypi.org/project/masstamilan-mcp/)
+[![Glama MCP Server](https://glama.ai/mcp/servers/HirthikBalaji/masstamilan-mcp/badges/score.svg)](https://glama.ai/mcp/servers/HirthikBalaji/masstamilan-mcp)
 [![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-purple.svg)](https://modelcontextprotocol.io/)
@@ -26,6 +27,17 @@ An async [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server
 
 - Python 3.12+
 - [`uv`](https://docs.astral.sh/uv/)
+
+## Try It Online (Glama)
+
+You can inspect this server on [Glama](https://glama.ai/mcp/servers/HirthikBalaji/masstamilan-mcp) before installing it:
+
+- Browse the server's tools, schemas, and quality score on the [Glama MCP Server listing](https://glama.ai/mcp/servers/HirthikBalaji/masstamilan-mcp).
+- Test the server online using [MCP Inspector](https://glama.ai/mcp/inspector).
+
+<a href="https://glama.ai/mcp/servers/HirthikBalaji/masstamilan-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/HirthikBalaji/masstamilan-mcp/badge" alt="masstamilan-mcp MCP server" />
+</a>
 
 ## Installation
 
