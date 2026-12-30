@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments & caches
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local environment & OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Downloaded media artifacts
+downloads/
+*.mp3
+*.zip

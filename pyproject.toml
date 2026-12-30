@@ -1,0 +1,67 @@
+[project]
+name = "masstamilan-mcp"
+version = "0.1.0"
+description = "MCP server to search, browse, and download Tamil songs and albums from masstamilan.dev"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Hirthik Balaji C", email = "hirthikbalaji2006@gmail.com" },
+]
+keywords = ["mcp", "model-context-protocol", "masstamilan", "tamil-songs", "music-downloader"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Multimedia :: Sound/Audio",
+]
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "httpx>=0.29.0",
+    "mcp>=2.4.1",
+]
+
+[project.urls]
+Homepage = "https://github.com/HirthikBalaji/masstamilan-mcp"
+Repository = "https://github.com/HirthikBalaji/masstamilan-mcp"
+Issues = "https://github.com/HirthikBalaji/masstamilan-mcp/issues"
+Changelog = "https://github.com/HirthikBalaji/masstamilan-mcp/blob/main/CHANGELOG.md"
+
+[project.scripts]
+masstamilan-mcp = "masstamilan_mcp:main"
+
+[build-system]
+requires = ["uv_build>=0.12.23,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "mypy>=2.5.0",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "respx>=0.23.1",
+    "ruff>=0.17.8",
+]
+
+[tool.pytest.ini_options]
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E501"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+warn_unreachable = true
+files = ["src", "tests"]
