@@ -17,7 +17,7 @@ from pydantic import Field
 
 from .client import MassTamilanClient, MassTamilanError
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 from .models import (
     AlbumDetails,
     AlbumDownloadResult,

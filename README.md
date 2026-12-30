@@ -1,3 +1,5 @@
+<!-- mcp-name: io.github.HirthikBalaji/masstamilan-mcp -->
+
 # MassTamilan MCP Server
 
 [![CI](https://github.com/HirthikBalaji/masstamilan-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/HirthikBalaji/masstamilan-mcp/actions/workflows/ci.yml)
@@ -130,7 +132,10 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md) for guidel
 
 ## Disclaimer
 
-This project only automates browsing and downloading publicly accessible pages from `masstamilan.dev` for personal and educational use. It does not host or redistribute audio files and does not bypass anti-bot protections.
+- **Non-Affiliation**: This project is an independent, community-built MCP server and is not affiliated with, endorsed by, or officially connected to `masstamilan.dev`.
+- **Personal & Educational Use**: Intended solely for personal, archival, or educational automation of publicly accessible web pages. This project does not host, mirror, or redistribute any audio files.
+- **Copyright & Terms**: Users are solely responsible for complying with applicable copyright laws, licensing rules, and the terms of service of any website accessed using this tool.
+- **Anti-Bot Respect**: The client does not attempt to bypass Cloudflare or anti-bot protections and raises a clear error if a request is challenged.
 
 ## License
 

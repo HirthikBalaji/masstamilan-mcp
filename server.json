@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.HirthikBalaji/masstamilan-mcp",
+  "title": "MassTamilan MCP Server",
+  "description": "Search, browse, and download Tamil movie songs and albums from masstamilan.dev.",
+  "repository": {
+    "url": "https://github.com/HirthikBalaji/masstamilan-mcp",
+    "source": "github"
+  },
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "masstamilan-mcp",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
