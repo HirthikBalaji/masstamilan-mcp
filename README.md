@@ -39,6 +39,8 @@ You can inspect this server on [Glama](https://glama.ai/mcp/servers/HirthikBalaj
   <img width="380" height="200" src="https://glama.ai/mcp/servers/HirthikBalaji/masstamilan-mcp/badge" alt="masstamilan-mcp MCP server" />
 </a>
 
+[![MassTamilan MCP server](https://mcprush.com/badge/masstamilan-mcp/card.svg)](https://mcprush.com/to/masstamilan-mcp?ref=badge)
+
 ## Installation
 
 Install globally as a CLI tool with [`uv`](https://docs.astral.sh/uv/):
